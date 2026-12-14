@@ -1,75 +1,77 @@
-# Shehara-kaveesha---Website
-My personal Website 
-
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-<meta charset="UTF-8">
+<title>Shebara Kaveesha - Travel World</title>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Shehara Kaveesha</title>
 <style>
-* { box-sizing: border-box; }
 body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #101010;
+  background-color: #0a0a0a;
   color: white;
+  font-family: Arial, sans-serif;
   text-align: center;
+  margin: 0;
+  padding: 0;
 }
-header {
-  padding: 22px;
+.top {
+  padding: 60px 20px;
+  background: linear-gradient(to bottom, #1a1a1a, #0a0a0a);
+}
+h1 {
   color: #d4af37;
-  font-size: 22px;
-  font-weight: bold;
+  font-size: 45px;
+  margin: 10px 0;
+  letter-spacing: 2px;
 }
-.hero { padding: 85px 15px; }
-.hero h1 {
-  font-size: 38px;
-  color: #d4af37;
+p {
+  color: #cccccc;
+  font-size: 17px;
+  line-height: 1.6;
 }
-.hero p { color: #ccc; }
-section { padding: 35px 20px; }
-h2 { color: #d4af37; }
-.card {
-  background: #202020;
-  margin: 12px auto;
-  padding: 20px;
-  border-radius: 12px;
-  max-width: 450px;
+.gold-line {
+  width: 80px;
+  height: 3px;
+  background: #d4af37;
+  margin: 20px auto;
 }
-footer {
+.box {
+  background: #1a1a1a;
+  border: 1px solid #d4af37;
+  border-radius: 15px;
   padding: 25px;
-  color: #aaa;
+  margin: 20px;
+  text-align: left;
+}
+.box h2 {
+  color: #d4af37;
+  margin-top: 0;
+}
+.btn {
+  display: inline-block;
+  background: #d4af37;
+  color: black;
+  padding: 12px 30px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 15px;
+}
+.footer {
+  padding: 20px;
+  color: #888;
+  font-size: 13px;
 }
 </style>
 </head>
 <body>
 
-<header>SHEHARA KAVEESHA</header>
-
-<div class="hero">
-  <h1>Hello, I'm Shehara!</h1>
-  <p>Welcome to my personal website.</p>
+<div class="top">
+  <p style="letter-spacing: 4px; color: #d4af37;">✦ WELCOME TO MY WORLD ✦</p>
+  <h1>SHEBARA KAVEESHA</h1>
+  <div class="gold-line"></div>
+  <p>Travel | Dreams | Memories<br>ලෝකය වටේ ඇවිදින්න ආස කරන කොල්ලෙක්</p>
+  <a class="btn" href="#about">Explore My World</a>
 </div>
 
-<section>
-  <h2>About Me</h2>
-  <div class="card">
-    Welcome to my world!
-    This is my personal website.
-  </div>
-</section>
-
-<section>
-  <h2>My Interests</h2>
-  <div class="card">Traveling ✈️</div>
-  <div class="card">Vehicles 🚗</div>
-  <div class="card">Dreams 🌟</div>
-</section>
-
-<footer>
-  © 2026 Shehara Kaveesha
-</footer>
-
-</body>
-</html>
+<div class="box" id="about">
+  <h2>✈️ About Me</h2>
+  <p>Hi! ම
